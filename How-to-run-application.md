@@ -21,6 +21,8 @@ In order to start server run:
 
 `$ python manage.py runserver`
 
+application will be running on http://127.0.0.1:5000/
+
 To start frontend in development mode run:
 `$ npm start`
 
