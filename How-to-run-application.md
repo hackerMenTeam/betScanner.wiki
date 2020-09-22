@@ -7,25 +7,41 @@
 
 2. Init database:
 
-    `$ python manage.py create_db`
+        $ python manage.py create_db
 
 3. Install node modules:
     
-    `$ cd static`
+        $ cd static
     
-    `$ npm install`
+        $ npm install
 
 ## Run application
 
-In order to start server run:
+### After pulling latest changes from repo you might need to update database and node modules.
 
-`$ python manage.py runserver`
+* To update database run:
 
-application will be running on http://127.0.0.1:5000/
+        $ python manage.py upgrade
 
-To start frontend in development mode run:
-`$ npm start`
+ * To update node modules run:
 
-To build frontend run:
+        $ npm install
 
-`$ npm run build:production`
+### Start application in production mode
+1. To build frontend in production mode run:
+
+        $ npm run build:production
+
+2. To start server run:
+
+       $ python manage.py runserver
+
+    application will be running on http://127.0.0.1:5000/
+
+### Start application in development mode
+1. Start flask server in development mode in IDE (see how to set up https://www.jetbrains.com/help/pycharm/run-debug-configuration-flask-server.html)
+2. To start frontend in development mode run:
+    
+        $ npm start
+
+    application will be running on http://localhost:3000/
