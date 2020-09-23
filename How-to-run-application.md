@@ -5,11 +5,15 @@
    2) CHROMEDRIVER_PATH = path to chromedriver.exe
    3) GOOGLE_CHROME_BIN = path to chrome.exe
 
-2. Init database:
+2. Install python dependencies:
+
+        $ pip install -r requirements.txt
+
+3. Init database:
 
         $ python manage.py create_db
 
-3. Install node modules:
+4. Install node modules:
     
         $ cd static
     
