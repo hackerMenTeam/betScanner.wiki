@@ -25,7 +25,7 @@
 
 * To update database run:
 
-        $ python manage.py upgrade
+        $ python manage.py db upgrade
 
  * To update node modules run:
 
