@@ -1,7 +1,7 @@
 ## First run preparations
 1. Set environment variables:
   
-   1) BET_SCANNER_DATABASE_URI = postgresql://{username}:{password}@localhost:{port}/bet_scanner
+   1) BET_SCANNER_DATABASE_URI = postgresql://username:password@localhost:port/bet_scanner
    2) CHROMEDRIVER_PATH = path to chromedriver.exe
    3) GOOGLE_CHROME_BIN = path to chrome.exe
 
