@@ -15,3 +15,8 @@ Alembic is used as db version manager.
 * To apply changes to database run:
 
 `$ python manage.py upgrade`
+
+* If error 'Target database is not up to date.'
+
+`$ python manage.py db stamp head`
+
