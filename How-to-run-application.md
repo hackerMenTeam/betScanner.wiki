@@ -34,7 +34,7 @@
 ### Start application in production mode
 1. To build frontend in production mode run:
 
-        $ npm run build:production
+        $ npm run build
 
 2. To start server run:
 
